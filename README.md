@@ -29,9 +29,9 @@ feature engineering and outlier removal.
 | Model | R² Score |
 |-------|----------|
 | Basic Linear Regression | 79.42% |
-| Improved (Poly + Scaling) | Higher ✅ |
+| Improved (Poly + Scaling) | 85.81% (+6.39%) |
 
 ## 🚀 How to Run
-1. Open `fuel_consumption_improved.py` in Google Colab
+1. Open `Fuel_Consumption_Improved.ipynb` in Google Colab
 2. Run all cells in order
 3. View evaluation results and plots
