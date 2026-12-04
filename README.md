@@ -6,7 +6,7 @@ using Polynomial Linear Regression with full data preprocessing pipeline.
 ## 📌 Project Overview
 Built and improved a regression model that predicts miles-per-gallon (MPG)
 for vehicles based on engine and design features.
-Achieved R² improvement from 79.42% → improved score through
+Achieved R² improvement from 79.42% → 85.81% (+6.39%) through
 feature engineering and outlier removal.
 
 ## 🛠️ Technologies Used
